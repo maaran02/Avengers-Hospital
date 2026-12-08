@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-scale: 1;
+}
+
+html {
+  font-size: calc(16px * var(--font-scale));
+  scroll-behavior: smooth;
+}
+
+/* Visible WCAG 2.2 AA focus indicators */
+*:focus-visible {
+  outline: 3px solid #0284c7;
+  outline-offset: 2px;
+}
+
+/* Minimum 44x44 CSS pixel touch targets for interactive controls */
+.touch-target {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* High contrast mode */
+.high-contrast {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+.high-contrast header,
+.high-contrast nav,
+.high-contrast main,
+.high-contrast section,
+.high-contrast footer,
+.high-contrast .hc-surface {
+  background-color: #09090b !important;
+  color: #ffffff !important;
+  border-color: #facc15 !important;
+}
+
+.high-contrast a,
+.high-contrast button {
+  border-color: #facc15 !important;
+}
+
+.high-contrast .hc-muted {
+  color: #e2e8f0 !important;
+}
+
+/* Reduced motion mode */
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}

@@ -1,0 +1,14 @@
+{
+  "base_model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "base_model_license": "Apache-2.0",
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.1,
+  "max_seq_length": 320,
+  "trainable_params": 921600,
+  "total_params": 135436608,
+  "trainable_pct": 0.6805,
+  "best_eval_loss": 2.6652,
+  "best_eval_perplexity": 14.371,
+  "duration_seconds": 1912.12
+}

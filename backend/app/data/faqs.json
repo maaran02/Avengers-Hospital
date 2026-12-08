@@ -1,0 +1,95 @@
+{
+  "sample_data_notice": "SAMPLE DATA – NOT VERIFIED REAL HOSPITAL INFORMATION. Bilingual English & Tamil administrative FAQs.",
+  "faqs": [
+    {
+      "id": "FAQ_HOSP_01",
+      "category": "hospital_intro",
+      "source_id": "HOSPITAL_INFO_001",
+      "question_en": "What is Avengers Hospital?",
+      "answer_en": "Avengers Hospital is a demonstration multispecialty hospital platform ('Protecting Health. Serving Humanity.') offering outpatient clinics, 24/7 pharmacy, diagnostic imaging, and bilingual English and Tamil patient assistance using sample data.",
+      "question_ta": "அவெஞ்சர்ஸ் மருத்துவமனை என்றால் என்ன?",
+      "answer_ta": "அவெஞ்சர்ஸ் மருத்துவமனை ('ஆரோக்கியத்தைப் பாதுகாப்போம். மனிதநேயத்திற்கு சேவை செய்வோம்.') என்பது வெளிநோயாளி பிரிவுகள், 24/7 மருந்தகம், ஆய்வகம் மற்றும் ஆங்கிலம்-தமிழ் நோயாளி உதவி வசதிகளைக் கொண்ட ஒரு செயல்விளக்க பன்னோக்கு மருத்துவமனைத் தளமாகும்."
+    },
+    {
+      "id": "FAQ_DEPT_01",
+      "category": "departments",
+      "source_id": "DEPT_ALL_001",
+      "question_en": "Which departments are available at Avengers Hospital?",
+      "answer_en": "Avengers Hospital has 8 demonstration departments: Cardiology, Neurology, Orthopaedics, General Medicine, Paediatrics, Dermatology, Emergency & Trauma, and Laboratory & Diagnostics.",
+      "question_ta": "அவெஞ்சர்ஸ் மருத்துவமனையில் என்னென்ன துறைகள் உள்ளன?",
+      "answer_ta": "அவெஞ்சர்ஸ் மருத்துவமனையில் இதயவியல் (Cardiology), நரம்பியல் (Neurology), எலும்பியல் (Orthopaedics), பொது மருத்துவம் (General Medicine), குழந்தைகள் நல மருத்துவம் (Paediatrics), தோல் மருத்துவம் (Dermatology), அவசர சிகிச்சைப் பிரிவு மற்றும் ஆய்வகம் & நோயறிதல் பிரிவு ஆகிய 8 துறைகள் உள்ளன."
+    },
+    {
+      "id": "FAQ_DOC_01",
+      "category": "doctor_schedules",
+      "source_id": "DOC_PROFILE_001",
+      "question_en": "What are the consultation timings for Cardiology?",
+      "answer_en": "In our sample schedule, Cardiology OPD runs Monday to Saturday 9:00 AM – 5:00 PM on the 2nd Floor, East Wing. Dr. Aarav Stark consults 9:00 AM – 1:00 PM and 2:30 PM – 5:00 PM (Mon–Sat), and Dr. Meera Danvers consults 10:00 AM – 2:00 PM (Mon, Wed, Fri, Sat).",
+      "question_ta": "இதயவியல் பிரிவு மருத்துவர் ஆலோசனை நேரங்கள் என்ன?",
+      "answer_ta": "மாதிரி அட்டவணையின்படி, இதயவியல் பிரிவு 2-வது தளம் கிழக்குப் பிரிவில் திங்கள் முதல் சனி வரை காலை 9:00 – மாலை 5:00 மணி வரை செயல்படுகிறது. டாக்டர் ஆரவ் ஸ்டார்க் காலை 9:00–1:00 & மதியம் 2:30–5:00 மற்றும் டாக்டர் மீரா டான்வர்ஸ் காலை 10:00–2:00 வரை ஆலோசனை வழங்குகிறார்கள்."
+    },
+    {
+      "id": "FAQ_APT_01",
+      "category": "appointments",
+      "source_id": "APPOINTMENT_POLICY_001",
+      "question_en": "How do I book an appointment?",
+      "answer_en": "You can submit an appointment request through the Patient Dashboard (Find a Doctor -> Request Appointment) or contact the Appointment Desk at +91-000-555-0110 (Sample Demo). Bring a valid government photo ID and prior medical records. Note that online submissions create a demonstration request only.",
+      "question_ta": "மருத்துவர் சந்திப்பை (Appointment) எவ்வாறு முன்பதிவு செய்வது?",
+      "answer_ta": "நோயாளி டாஷ்போர்டில் உள்ள 'மருத்துவரைத் தேடு' பிரிவு வழியாக செயல்விளக்க முன்பதிவு கோரிக்கையை சமர்ப்பிக்கலாம் அல்லது முன்பதிவு மையத்தை (+91-000-555-0110 மாதிரி எண்) தொடர்பு கொள்ளலாம். அரசு புகைப்பட அடையாள அட்டை மற்றும் பழைய மருத்துவ அறிக்கைகளை எடுத்து வரவும்."
+    },
+    {
+      "id": "FAQ_LAB_01",
+      "category": "laboratory_tests",
+      "source_id": "LAB_SERVICES_001",
+      "question_en": "What laboratory tests are available and when is the lab open?",
+      "answer_en": "The Clinical Laboratory (1st Floor, North Wing) offers Complete Blood Count (CBC), Fasting Glucose & HbA1c, Lipid Profile, Thyroid Panel (TSH/T3/T4), Liver & Kidney Function Tests, and Urine Routine/Culture. Hours are Mon–Sat 6:30 AM – 8:00 PM and Sunday 7:00 AM – 2:00 PM.",
+      "question_ta": "ஆய்வகத்தில் என்னென்ன பரிசோதனைகள் உள்ளன, நேரம் என்ன?",
+      "answer_ta": "1-வது தளம் வடக்குப் பிரிவில் உள்ள ஆய்வகத்தில் CBC, ரத்த சர்க்கரை & HbA1c, கொழுப்பு அளவு (Lipid Profile), தைராய்டு, கல்லீரல் (LFT), சிறுநீரக (KFT) மற்றும் சிறுநீர் பரிசோதனைகள் கிடைக்கின்றன. நேரம்: திங்கள்–சனி காலை 6:30 – இரவு 8:00; ஞாயிறு காலை 7:00 – மதியம் 2:00."
+    },
+    {
+      "id": "FAQ_PHARM_01",
+      "category": "pharmacy",
+      "source_id": "PHARMACY_001",
+      "question_en": "Where is the pharmacy located and what are its hours?",
+      "answer_en": "The Avengers Hospital Pharmacy is on the Ground Floor, East Wing (near the Main Atrium) and operates 24/7 in the demonstration schedule. Prescription medicines require a valid signed prescription from a registered doctor.",
+      "question_ta": "மருந்தகம் எங்கே உள்ளது மற்றும் அதன் நேரங்கள் என்ன?",
+      "answer_ta": "அவெஞ்சர்ஸ் மருத்துவமனை மருந்தகம் தரைத்தளம், கிழக்குப் பிரிவில் (பிரதான வரவேற்பு அருகில்) உள்ளது மற்றும் 24/7 செயல்படுகிறது. மருந்துச் சீட்டு மருந்துகளுக்கு பதிவு பெற்ற மருத்துவரின் பரிந்துரை அவசியம்."
+    },
+    {
+      "id": "FAQ_INS_01",
+      "category": "insurance",
+      "source_id": "BILLING_INSURANCE_001",
+      "question_en": "Which insurance providers are accepted and how does cashless treatment work?",
+      "answer_en": "Accepted demo providers include ShieldGuard Health Insurance, StarkCare TPA Services, Asgard Star Mediclaim, United Wellness Assurance, and National Citizen Health Trust. For cashless care, visit the Ground Floor TPA Insurance Desk with your insurance card, policy document, photo ID, and doctor's admission advice.",
+      "question_ta": "எந்த காப்பீட்டு நிறுவனங்கள் ஏற்கப்படுகின்றன மற்றும் பணமில்லா சிகிச்சை எப்படி வேலை செய்கிறது?",
+      "answer_ta": "ShieldGuard, StarkCare TPA, Asgard Star Mediclaim, United Wellness Assurance மற்றும் National Citizen Health Trust ஆகிய மாதிரி காப்பீட்டு நிறுவனங்கள் ஏற்கப்படுகின்றன. பணமில்லா சிகிச்சைக்கு தரைத்தள TPA காப்பீட்டுப் பிரிவில் காப்பீட்டு அட்டை, அடையாள அட்டை மற்றும் மருத்துவரின் பரிந்துரையை சமர்ப்பிக்கவும்."
+    },
+    {
+      "id": "FAQ_VISIT_01",
+      "category": "visiting_hours",
+      "source_id": "HOSPITAL_INFO_001",
+      "question_en": "What are the visiting hours?",
+      "answer_en": "General ward visiting hours are 10:00 AM – 12:00 PM and 4:00 PM – 7:00 PM daily. ICU visiting hours are 11:00 AM – 11:30 AM and 5:00 PM – 5:30 PM with a maximum of 2 visitors at a time.",
+      "question_ta": "பார்வையாளர் நேரங்கள் என்ன?",
+      "answer_ta": "பொது வார்டு பார்வையாளர் நேரங்கள் தினமும் காலை 10:00 – மதியம் 12:00 மற்றும் மாலை 4:00 – இரவு 7:00. ICU பார்வையாளர் நேரங்கள் காலை 11:00 – 11:30 மற்றும் மாலை 5:00 – 5:30 (அதிகபட்சம் 2 நபர்கள்)."
+    },
+    {
+      "id": "FAQ_EMERG_01",
+      "category": "emergency",
+      "source_id": "EMERGENCY_POLICY_001",
+      "question_en": "How can I contact emergency services?",
+      "answer_en": "The Emergency & Trauma Wing is at Ground Floor, North Gate, open 24/7 (Sample Demo Desk: +91-000-555-0199). In a real medical emergency, do not wait—call your local emergency number immediately or go to the nearest emergency room.",
+      "question_ta": "அவசர சேவைகளை எவ்வாறு தொடர்பு கொள்வது?",
+      "answer_ta": "அவசர மற்றும் விபத்து சிகிச்சைப் பிரிவு தரைத்தளம், வடக்கு நுழைவாயிலில் 24/7 செயல்படுகிறது (மாதிரி எண்: +91-000-555-0199). உண்மையான மருத்துவ அவசர நிலையில் உடனடியாக உள்ளூர் அவசர எண்ணை அழைக்கவும் அல்லது அருகிலுள்ள அவசர சிகிச்சைப் பிரிவுக்குச் செல்லவும்."
+    },
+    {
+      "id": "FAQ_PARK_01",
+      "category": "parking",
+      "source_id": "HOSPITAL_INFO_001",
+      "question_en": "Is parking available at the hospital?",
+      "answer_en": "Yes, 24/7 multi-level parking is available in Basement 1 (B1) and Basement 2 (B2), with 12 dedicated accessible parking bays near Elevator Lobby A on B1 and wheelchair drop-off at the Main Atrium.",
+      "question_ta": "மருத்துவமனையில் வாகன நிறுத்துமிடம் உள்ளதா?",
+      "answer_ta": "ஆம், அடித்தளம் 1 (B1) மற்றும் அடித்தளம் 2 (B2) ஆகியவற்றில் 24/7 வாகன நிறுத்துமிடம் உள்ளது. B1 லிப்ட் A அருகில் 12 மாற்றுத்திறனாளி வாகன நிறுத்தும் இடங்களும் உள்ளன."
+    }
+  ]
+}

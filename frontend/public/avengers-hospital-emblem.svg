@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avengers Hospital Circular A Emblem">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1D3A" />
+      <stop offset="100%" stop-color="#1E40AF" />
+    </linearGradient>
+    <linearGradient id="silverRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="50%" stop-color="#CBD5E1" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#shieldGrad)" stroke="url(#silverRing)" stroke-width="5" />
+  <circle cx="60" cy="60" r="46" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.55" />
+  <path d="M58 22 L34 94 L46 94 L52 74 L69 74 L74 86 L86 86 L66 22 Z M55 62 L61 40 L67 62 Z" fill="#FFFFFF" />
+  <rect x="74" y="65" width="16" height="5" rx="2" fill="#DC2626" />
+  <rect x="79.5" y="59.5" width="5" height="16" rx="2" fill="#DC2626" />
+  <path d="M22 65 Q60 54 98 65" fill="none" stroke="url(#silverRing)" stroke-width="3" stroke-linecap="round" />
+</svg>

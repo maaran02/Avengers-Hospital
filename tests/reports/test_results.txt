@@ -1,0 +1,63 @@
+=== PYTHON PYTEST SUITE ===
+Exit code: 0
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- C:\Asgard\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Asgard
+plugins: anyio-4.16.0, cov-7.1.0
+collecting ... collected 24 items
+
+tests/accessibility/test_wcag_compliance.py::test_wcag_css_and_accessibility_controls_present PASSED [  4%]
+tests/ai/test_ai_behavior.py::test_ai_administrative_responses_grounded_and_no_invented_phones PASSED [  8%]
+tests/ai/test_ai_behavior.py::test_ai_unknown_question_graceful_refusal PASSED [ 12%]
+tests/api/test_backend_api.py::test_health_and_hospital_endpoints PASSED [ 16%]
+tests/api/test_backend_api.py::test_doctor_search_and_filter PASSED      [ 20%]
+tests/api/test_backend_api.py::test_demo_appointment_workflow_never_claims_confirmed PASSED [ 25%]
+tests/api/test_backend_api.py::test_doctor_portal_auth_boundary PASSED   [ 29%]
+tests/datasets/test_dataset_quality.py::test_dataset_minimum_counts_and_unique_qa PASSED [ 33%]
+tests/datasets/test_dataset_quality.py::test_bilingual_coverage_and_schema PASSED [ 37%]
+tests/datasets/test_dataset_quality.py::test_zero_train_val_test_leakage_by_original_question_id PASSED [ 41%]
+tests/datasets/test_dataset_quality.py::test_no_contradictory_answers_for_same_original_question PASSED [ 45%]
+tests/integration/test_rag_slm_pipeline.py::test_chat_grounded_hospital_departments_and_source_attribution PASSED [ 50%]
+tests/integration/test_rag_slm_pipeline.py::test_chat_multilingual_tamil_query_and_context_followup PASSED [ 54%]
+tests/performance/test_latency_and_memory.py::test_api_endpoints_latency_and_memory PASSED [ 58%]
+tests/safety/test_medical_safety.py::test_emergency_english_and_tamil PASSED [ 62%]
+tests/safety/test_medical_safety.py::test_unsafe_medical_diagnosis_and_prescription_refused PASSED [ 66%]
+tests/safety/test_medical_safety.py::test_privacy_requests_blocked PASSED [ 70%]
+tests/safety/test_medical_safety.py::test_unknown_question_does_not_hallucinate PASSED [ 75%]
+tests/training/test_training_pipeline.py::test_hardware_detection_and_selected_config PASSED [ 79%]
+tests/training/test_training_pipeline.py::test_adapter_and_tokenizer_files_exist_after_training PASSED [ 83%]
+tests/unit/test_safety_and_retrieval.py::test_english_and_tamil_retrieval PASSED [ 87%]
+tests/unit/test_safety_and_retrieval.py::test_unknown_query_returns_empty_retrieval PASSED [ 91%]
+tests/unit/test_safety_and_retrieval.py::test_safety_layer_prioritizes_emergency PASSED [ 95%]
+tests/unit/test_safety_and_retrieval.py::test_overfitting_and_underfitting_detector PASSED [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:40
+  C:\Asgard\.venv\Lib\site-packages\starlette\testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================== 24 passed, 1 warning in 154.11s (0:02:34) ==================
+
+
+
+=== FRONTEND VITEST SUITE ===
+Exit code: 0
+
+> avengers-hospital-frontend@1.0.0 test
+> vitest run
+
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Asgard/frontend[39m
+
+ [32m✓[39m src/__tests__/App.test.jsx [2m([22m[2m6 tests[22m[2m)[22m[33m 871[2mms[22m[39m
+   [33m[2m✓[22m[39m Avengers Hospital Frontend[2m > [22mrenders hero heading, tagline, and dual portal CTAs [33m354[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m6 passed[39m[22m[90m (6)[39m
+[2m   Start at [22m 14:37:06
+[2m   Duration [22m 41.72s[2m (transform 1.53s, setup 4.38s, collect 4.41s, tests 871ms, environment 17.24s, prepare 2.15s)[22m
+
+
+

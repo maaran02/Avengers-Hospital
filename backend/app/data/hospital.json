@@ -1,0 +1,111 @@
+{
+  "sample_data_notice": "SAMPLE DATA – NOT VERIFIED REAL HOSPITAL INFORMATION. For demonstration purposes only.",
+  "hospital_name": "Avengers Hospital",
+  "hospital_name_ta": "அவெஞ்சர்ஸ் மருத்துவமனை",
+  "tagline": "Protecting Health. Serving Humanity.",
+  "tagline_ta": "ஆரோக்கியத்தைப் பாதுகாப்போம். மனிதநேயத்திற்கு சேவை செய்வோம்.",
+  "disclaimer": "This is a demonstration platform using synthetic sample data. It is not a certified medical system and does not provide medical diagnosis, prescriptions, or real emergency dispatch.",
+  "disclaimer_ta": "இது செயற்கை மாதிரி தரவைப் பயன்படுத்தும் ஒரு செயல்விளக்கத் தளமாகும். இது மருத்துவ நோயறிதல், மருந்துச் சீட்டு அல்லது உண்மையான அவசர சேவையை வழங்காது.",
+  "location": {
+    "address": "42 Stark Medical Avenue, Anna Nagar East, Chennai, Tamil Nadu 600102 (Demonstration Address)",
+    "address_ta": "42 ஸ்டார்க் மருத்துவ நிழற்சாலை, அண்ணா நகர் கிழக்கு, சென்னை 600102 (மாதிரி முகவரி)",
+    "landmark": "Near Demonstration Health Park",
+    "parking": {
+      "summary": "Multi-level patient and visitor parking is available in Basement 1 (B1) and Basement 2 (B2), plus ground-floor wheelchair drop-off at the Main Atrium.",
+      "summary_ta": "நோயாளிகள் மற்றும் பார்வையாளர்களுக்கான வாகன நிறுத்துமிடம் அடித்தளம் 1 (B1) மற்றும் அடித்தளம் 2 (B2) ஆகியவற்றில் உள்ளது. தரைத்தளத்தில் சக்கர நாற்காலி இறங்கும் வசதியும் உள்ளது.",
+      "hours": "24/7 (Demonstration Schedule)",
+      "accessibility_bays": "12 dedicated accessible parking bays near Elevator Lobby A on B1."
+    }
+  },
+  "contacts": {
+    "general_reception": "+91-000-555-0100 (SAMPLE DEMO NUMBER)",
+    "appointment_desk": "+91-000-555-0110 (SAMPLE DEMO NUMBER)",
+    "emergency_desk": "+91-000-555-0199 (SAMPLE DEMO NUMBER – In a real emergency, call your local emergency number immediately)",
+    "pharmacy_desk": "+91-000-555-0120 (SAMPLE DEMO NUMBER)",
+    "billing_insurance_desk": "+91-000-555-0130 (SAMPLE DEMO NUMBER)",
+    "email": "helpdesk@avengers-hospital.demo.invalid"
+  },
+  "visiting_hours": {
+    "general_wards": "10:00 AM – 12:00 PM and 4:00 PM – 7:00 PM daily",
+    "general_wards_ta": "பொது வார்டுகள்: தினமும் காலை 10:00 – மதியம் 12:00 மற்றும் மாலை 4:00 – இரவு 7:00",
+    "icu_critical_care": "11:00 AM – 11:30 AM and 5:00 PM – 5:30 PM (maximum 2 visitors at a time)",
+    "icu_critical_care_ta": "தீவிர சிகிச்சைப் பிரிவு (ICU): காலை 11:00 – 11:30 மற்றும் மாலை 5:00 – 5:30 (அதிகபட்சம் 2 பார்வையாளர்கள்)",
+    "outpatient_hours": "Monday to Saturday, 8:00 AM – 8:00 PM; Sunday Urgent OPD 9:00 AM – 1:00 PM",
+    "emergency_hours": "24/7 Emergency & Trauma Triage (Demonstration Info)"
+  },
+  "admission_procedure": {
+    "source_id": "ADMISSION_POLICY_001",
+    "steps": [
+      "Obtain an admission advice slip from the consulting Avengers Hospital doctor.",
+      "Visit the Admission & Registration Counter in the Main Atrium (Ground Floor).",
+      "Present valid government photo ID, previous medical records, and insurance card (if applicable).",
+      "Complete the patient consent and room-category preference form.",
+      "Collect the inpatient wristband and ward assignment."
+    ],
+    "steps_ta": [
+      "மருத்துவரிடம் இருந்து உள்நோயாளி அனுமதிப் பரிந்துரைச் சீட்டைப் பெறவும்.",
+      "தரைத்தளத்தில் உள்ள தலைமை வரவேற்பு மற்றும் அனுமதிப் பிரிவுக்குச் செல்லவும்.",
+      "செல்லுபடியாகும் புகைப்பட அடையாள அட்டை, பழைய மருத்துவ அறிக்கைகள் மற்றும் காப்பீட்டு அட்டையை வழங்கவும்.",
+      "ஒப்புதல் படிவம் மற்றும் அறை வகை விருப்பத்தை பூர்த்தி செய்யவும்.",
+      "நோயாளி அடையாளப் பட்டை மற்றும் வார்டு விவரத்தைப் பெறவும்."
+    ]
+  },
+  "discharge_procedure": {
+    "source_id": "DISCHARGE_POLICY_001",
+    "steps": [
+      "The attending doctor issues the discharge clearance and summary.",
+      "The nursing station forwards the final medication chart and discharge summary.",
+      "The Billing & Insurance Desk finalizes the bill or awaits cashless TPA approval (typically 2–4 hours in demonstration workflow).",
+      "Collect the signed discharge summary, lab reports, and pharmacy take-home instructions at the Billing Counter."
+    ],
+    "steps_ta": [
+      "சிகிச்சை அளிக்கும் மருத்துவர் டிஸ்சார்ஜ் அனுமதி மற்றும் சுருக்க அறிக்கையை வழங்குவார்.",
+      "செவிலியர் பிரிவு இறுதி மருந்துப் பட்டியலைச் சரிபார்க்கும்.",
+      "பில்லிங் மற்றும் காப்பீட்டுப் பிரிவு இறுதி கட்டணத்தை அல்லது காப்பீட்டு ஒப்புதலை நிறைவு செய்யும்.",
+      "கையொப்பமிடப்பட்ட டிஸ்சார்ஜ் சுருக்கம், ஆய்வக அறிக்கைகள் மற்றும் மருந்து விவரங்களைப் பெறவும்."
+    ]
+  },
+  "facilities": [
+    "24/7 Pharmacy (Ground Floor, East Wing)",
+    "Diagnostic Imaging & NABL-style Demo Clinical Laboratory (First Floor)",
+    "Wheelchair & Mobility Assistance at Main Entrance",
+    "Accessible Restrooms and Tactile Signage on Every Floor",
+    "Patient Helpdesk & Bilingual English/Tamil Support Desk",
+    "Cafeteria & Waiting Lounge (Ground Floor, West Wing)",
+    "Ambulance Bay (North Gate, Ground Floor)"
+  ],
+  "emergency_instructions": {
+    "source_id": "EMERGENCY_POLICY_001",
+    "warning_en": "MEDICAL EMERGENCY ALERT: If you or someone nearby is experiencing chest pain, severe breathing difficulty, sudden weakness/numbness, heavy bleeding, seizures, unconsciousness, or severe trauma, seek immediate emergency medical care right away.",
+    "warning_ta": "அவசர மருத்துவ எச்சரிக்கை: நெஞ்சு வலி, மூச்சுத் திணறல், திடீர் மயக்கம், அதிக ரத்தப்போக்கு, வலிப்பு அல்லது கடுமையான விபத்து ஏற்பட்டால் உடனடியாக அருகிலுள்ள அவசர சிகிச்சைப் பிரிவை அணுகவும்.",
+    "location": "Emergency & Trauma Wing, Ground Floor, North Gate Entrance (Avengers Hospital Demonstration Campus)",
+    "action_steps": [
+      "In a real-world emergency, call your local emergency services immediately (e.g., 108 / 112 in India or 911 in the US) or go to the nearest hospital Emergency Room.",
+      "For this Avengers Hospital demonstration platform, the Emergency Reception is located at Ground Floor, North Gate (Sample Demo Contact: +91-000-555-0199).",
+      "Do not wait for an AI chatbot response during a medical emergency."
+    ]
+  },
+  "announcements": [
+    {
+      "id": "ANN_001",
+      "title": "Bilingual English & Tamil Patient Desk Now Active",
+      "title_ta": "ஆங்கிலம் மற்றும் தமிழ் நோயாளி உதவி மையம் செயல்படுகிறது",
+      "summary": "Patients can interact with the Avengers Health Assistant and view department schedules in both English and Tamil (Sample Demo Notice).",
+      "priority": "info"
+    },
+    {
+      "id": "ANN_002",
+      "title": "Weekend Cardiology & General Medicine Morning Clinic",
+      "title_ta": "வார இறுதி இதயவியல் மற்றும் பொது மருத்துவ காலை பிரிவு",
+      "summary": "Saturday outpatient clinics operate 8:30 AM – 2:00 PM; Sunday Urgent OPD runs 9:00 AM – 1:00 PM (Sample Demo Notice).",
+      "priority": "schedule"
+    },
+    {
+      "id": "ANN_003",
+      "title": "WCAG 2.2 AA Accessibility Panel Enabled",
+      "title_ta": "WCAG 2.2 AA அணுகல் வசதி இயக்கப்பட்டுள்ளது",
+      "summary": "Use the header Accessibility button to adjust font size, enable high-contrast mode, reduce motion, or read aloud responses.",
+      "priority": "accessibility"
+    }
+  ]
+}

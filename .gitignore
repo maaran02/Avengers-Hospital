@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+dist_transfer/
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Hugging Face / Model large intermediate checkpoints
+training/checkpoints/
+*.ckpt
+*.tmp
+
+# Logs
+*.log

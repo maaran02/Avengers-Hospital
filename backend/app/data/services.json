@@ -1,0 +1,199 @@
+{
+  "sample_data_notice": "SAMPLE DATA – NOT VERIFIED REAL HOSPITAL INFORMATION. For demonstration purposes only.",
+  "appointments": {
+    "source_id": "APPOINTMENT_POLICY_001",
+    "booking_procedure": [
+      "Select a department or search for a doctor in the Find a Doctor directory.",
+      "Choose an available consultation day and timing slot (demonstration schedule).",
+      "Submit an appointment request via the Patient Dashboard Demonstration Booking Workflow, or visit the Ground Floor Appointment Desk (+91-000-555-0110 Sample Demo).",
+      "Note: Online submission creates a demonstration request ticket only—it is not a live hospital confirmation until verified by reception."
+    ],
+    "booking_procedure_ta": [
+      "மருத்துவரைத் தேடு பிரிவில் துறை அல்லது மருத்துவர் பெயரைத் தேர்ந்தெடுக்கவும்.",
+      "கிடைக்கும் ஆலோசனை நாள் மற்றும் நேரத்தைத் தேர்வு செய்யவும்.",
+      "நோயாளி டாஷ்போர்டில் உள்ள செயல்விளக்க முன்பதிவு படிவத்தை சமர்ப்பிக்கவும் அல்லது தரைத்தள முன்பதிவு மையத்தை (+91-000-555-0110 மாதிரி எண்) அணுகவும்.",
+      "குறிப்பு: இது செயல்விளக்க முன்பதிவு கோரிக்கை மட்டுமே."
+    ],
+    "required_documents": [
+      "Valid Government Photo ID (Aadhaar, Passport, Driving Licence, or Voter ID)",
+      "Existing medical records, prescriptions, or recent lab/scan reports",
+      "Health insurance card or policy number (if planning cashless or reimbursed care)",
+      "Referral letter (if referred from another clinic)"
+    ],
+    "required_documents_ta": [
+      "செல்லுபடியாகும் அரசாங்க புகைப்பட அடையாள அட்டை",
+      "பழைய மருத்துவ அறிக்கைகள், மருந்துச் சீட்டுகள் மற்றும் ஆய்வக அறிக்கைகள்",
+      "மருத்துவ காப்பீட்டு அட்டை (தேவைப்பட்டால்)",
+      "பரிந்துரை கடிதம் (இருந்தால்)"
+    ],
+    "cancellation_rescheduling": "Demonstration requests can be rescheduled or cancelled by contacting the Appointment Desk at least 4 hours prior to the requested slot or by updating the request at reception.",
+    "cancellation_rescheduling_ta": "குறைந்தது 4 மணி நேரத்திற்கு முன்பாக முன்பதிவு மையத்தைத் தொடர்பு கொண்டு நேரத்தை மாற்றவோ ரத்து செய்யவோ முடியும்.",
+    "faqs": [
+      {
+        "q": "Can I walk in without an appointment?",
+        "a": "General Medicine and Emergency triage accept walk-in patients, though pre-requested slots are recommended for specialty departments such as Cardiology and Neurology."
+      },
+      {
+        "q": "How early should I arrive before my consultation?",
+        "a": "Please arrive 15–20 minutes before your scheduled slot to complete registration and vital-sign check-in."
+      }
+    ]
+  },
+  "laboratory": {
+    "source_id": "LAB_SERVICES_001",
+    "location": "1st Floor, North Wing – Clinical Pathology & Sample Collection",
+    "location_ta": "1-வது தளம், வடக்குப் பிரிவு – மருத்துவ ஆய்வகம்",
+    "hours": "Monday–Saturday: 6:30 AM – 8:00 PM; Sunday: 7:00 AM – 2:00 PM",
+    "hours_ta": "திங்கள்–சனி: காலை 6:30 – இரவு 8:00; ஞாயிறு: காலை 7:00 – மதியம் 2:00",
+    "tests": [
+      {
+        "id": "LAB001",
+        "name": "Complete Blood Count (CBC)",
+        "name_ta": "முழு ரத்த அணுக்கள் பரிசோதனை (CBC)",
+        "preparation": "No fasting required.",
+        "preparation_ta": "வெறும் வயிற்றில் வரத் தேவையில்லை.",
+        "turnaround": "Same day (4–6 hours in demonstration workflow)"
+      },
+      {
+        "id": "LAB002",
+        "name": "Fasting Blood Glucose & HbA1c",
+        "name_ta": "உணவுக்கு முன் சர்க்கரை மற்றும் HbA1c",
+        "preparation": "8–10 hours overnight fasting (plain water allowed) for fasting glucose; HbA1c requires no fasting.",
+        "preparation_ta": "ரத்த சர்க்கரைக்கு 8–10 மணி நேரம் வெறும் வயிறு அவசியம் (தண்ணீர் குடிக்கலாம்); HbA1c-க்கு தேவை இல்லை.",
+        "turnaround": "Same day (6 hours)"
+      },
+      {
+        "id": "LAB003",
+        "name": "Lipid Profile",
+        "name_ta": "கொழுப்பு அளவு பரிசோதனை (Lipid Profile)",
+        "preparation": "10–12 hours overnight fasting recommended; drink plain water normally.",
+        "preparation_ta": "10–12 மணி நேரம் இரவு விரதம் பரிந்துரைக்கப்படுகிறது; சாதாரண தண்ணீர் குடிக்கலாம்.",
+        "turnaround": "Same day (6 hours)"
+      },
+      {
+        "id": "LAB004",
+        "name": "Thyroid Function Panel (TSH, Free T3, Free T4)",
+        "name_ta": "தைராய்டு பரிசோதனை (TSH, T3, T4)",
+        "preparation": "No strict fasting required; inform the technician if taking thyroid medication.",
+        "preparation_ta": "வெறும் வயிறு கட்டாயம் இல்லை; தைராய்டு மாத்திரை எடுப்பதைத் தெரிவிக்கவும்.",
+        "turnaround": "Same day (8 hours)"
+      },
+      {
+        "id": "LAB005",
+        "name": "Liver Function Test (LFT) & Kidney Function Test (KFT)",
+        "name_ta": "கல்லீரல் (LFT) மற்றும் சிறுநீரக (KFT) பரிசோதனை",
+        "preparation": "8 hours fasting is advised if bundled with morning metabolic panels.",
+        "preparation_ta": "காலை பரிசோதனைகளுடன் இணைந்தால் 8 மணி நேரம் வெறும் வயிறு பரிந்துரைக்கப்படுகிறது.",
+        "turnaround": "Same day (6–8 hours)"
+      },
+      {
+        "id": "LAB006",
+        "name": "Urine Routine & Culture",
+        "name_ta": "சிறுநீர் சாதாரண மற்றும் கல்ச்சர் பரிசோதனை",
+        "preparation": "Use sterile mid-stream morning sample container provided at the lab desk.",
+        "preparation_ta": "ஆய்வகத்தில் வழங்கப்படும் கிருமி நீக்கம் செய்யப்பட்ட குவளையில் நடு-ஓட்ட மாதிரியை வழங்கவும்.",
+        "turnaround": "Routine: 3 hours; Culture: 48 hours"
+      }
+    ]
+  },
+  "diagnostics": {
+    "source_id": "DIAGNOSTICS_001",
+    "location": "1st Floor, North Wing – Imaging & Cardiac Diagnostics",
+    "location_ta": "1-வது தளம், வடக்குப் பிரிவு – ஸ்கேன் மற்றும் இதயப் பரிசோதனை",
+    "hours": "Monday–Saturday: 7:00 AM – 8:00 PM; Emergency X-Ray & CT 24/7",
+    "services": [
+      {
+        "id": "DIAG001",
+        "name": "12-Lead ECG & 2D Echocardiogram",
+        "preparation": "Wear comfortable two-piece clothing; no fasting required.",
+        "location": "1st Floor, Cardiac Diagnostics Bay (adjacent to North Wing)"
+      },
+      {
+        "id": "DIAG002",
+        "name": "Digital X-Ray",
+        "preparation": "Remove metal jewellery or buttons near the scan region; inform staff if pregnant.",
+        "location": "1st Floor, Radiology Room 1"
+      },
+      {
+        "id": "DIAG003",
+        "name": "Ultrasound (Abdomen / Pelvis)",
+        "preparation": "Full bladder for pelvic ultrasound; 6 hours fasting for upper-abdomen scan (verify with radiology desk).",
+        "location": "1st Floor, Radiology Room 2"
+      },
+      {
+        "id": "DIAG004",
+        "name": "CT Scan & MRI Scan",
+        "preparation": "Remove all metallic items; MRI safety screening checklist mandatory; fasting 4–6 hours if contrast is ordered by doctor.",
+        "location": "Ground Floor Annex, Advanced Imaging Suite"
+      }
+    ]
+  },
+  "pharmacy": {
+    "source_id": "PHARMACY_001",
+    "location": "Ground Floor, East Wing (near Main Atrium)",
+    "location_ta": "தரைத்தளம், கிழக்குப் பிரிவு (பிரதான வரவேற்பு அருகில்)",
+    "hours": "Open 24 Hours, 7 Days a Week (Demonstration Schedule)",
+    "hours_ta": "24 மணி நேரமும், வாரத்தின் 7 நாட்களும் திறந்திருக்கும் (மாதிரி நேரம்)",
+    "contact": "+91-000-555-0120 (SAMPLE DEMO NUMBER)",
+    "policies": [
+      "Prescription-only medicines are dispensed strictly against a valid signed prescription from a registered medical practitioner.",
+      "Inpatient discharge medications are prepared upon nursing station clearance.",
+      "Over-the-counter wellness supplies and first-aid items are available at Counter 2.",
+      "Patients should verify medicine names, quantities, and printed dosage instructions at the counter before leaving."
+    ],
+    "policies_ta": [
+      "மருந்துச் சீட்டு மருந்துகள் பதிவு பெற்ற மருத்துவரின் செல்லுபடியாகும் பரிந்துரையின் அடிப்படையில் மட்டுமே வழங்கப்படும்.",
+      "டிஸ்சார்ஜ் நோயாளிகளுக்கான மருந்துகள் செவிலியர் பிரிவு ஒப்புதலுக்குப் பின் தயாரிக்கப்படும்.",
+      "பொது சுகாதாரப் பொருட்கள் கவுண்டர் 2-ல் கிடைக்கும்."
+    ]
+  },
+  "insurance_billing": {
+    "source_id": "BILLING_INSURANCE_001",
+    "desk_location": "Ground Floor, Central Billing & TPA Insurance Counter",
+    "desk_location_ta": "தரைத்தளம், மைய பில்லிங் மற்றும் காப்பீட்டுப் பிரிவு",
+    "hours": "Billing Counter: 24/7; Insurance TPA Desk: Mon–Sat 8:30 AM – 6:30 PM",
+    "contact": "+91-000-555-0130 (SAMPLE DEMO NUMBER)",
+    "accepted_insurance_providers": [
+      "ShieldGuard Health Insurance (Demo Provider)",
+      "StarkCare TPA Services (Demo Provider)",
+      "Asgard Star Mediclaim (Demo Provider)",
+      "United Wellness Assurance (Demo Provider)",
+      "National Citizen Health Trust (Demo Provider)"
+    ],
+    "cashless_procedure": [
+      "Visit the TPA Insurance Desk at Ground Floor with your Health Insurance Card, Policy Document, and Government Photo ID.",
+      "Submit the treating doctor's admission or procedure recommendation slip.",
+      "The TPA Desk sends a pre-authorization request to your insurer (demo workflow: 24–48 hours prior for planned procedures, or within 6 hours for urgent admission).",
+      "Once pre-authorization is approved, covered charges are settled directly with the insurer; non-covered consumables or co-pays are settled at discharge."
+    ],
+    "cashless_procedure_ta": [
+      "தரைத்தளத்தில் உள்ள காப்பீட்டுப் பிரிவுக்கு காப்பீட்டு அட்டை, பாலிசி நகல் மற்றும் அரசு புகைப்பட அடையாள அட்டையுடன் செல்லவும்.",
+      "மருத்துவரின் அனுமதி அல்லது சிகிச்சைப் பரிந்துரைச் சீட்டை சமர்ப்பிக்கவும்.",
+      "காப்பீட்டு நிறுவனத்திற்கு முன்-அனுமதி கோரிக்கை அனுப்பப்படும்.",
+      "ஒப்புதல் கிடைத்தவுடன், காப்பீடு பெறும் செலவுகள் நேரடியாகத் தீர்க்கப்படும்."
+    ],
+    "payment_methods": [
+      "UPI / QR Payments (Demonstration)",
+      "Debit and Credit Cards",
+      "Net Banking / NEFT",
+      "Cash (up to statutory hospital limits)",
+      "Approved Cashless Insurance / TPA"
+    ],
+    "required_documents": [
+      "Insurance Policy Card / E-Card",
+      "Patient Photo ID (Aadhaar / Passport / PAN / Driving Licence)",
+      "Provisional Diagnosis / Admission Advice Note from Doctor",
+      "Previous clinical records if requested by TPA"
+    ],
+    "billing_faqs": [
+      {
+        "q": "Where can I obtain an itemized bill for insurance reimbursement?",
+        "a": "An itemized final bill and payment receipts are issued at the Ground Floor Central Billing Counter upon discharge or outpatient billing closure."
+      },
+      {
+        "q": "Does Avengers Hospital publish exact treatment package prices online?",
+        "a": "Exact consultation or procedure estimates depend on clinical evaluation and room category; please request a written estimate at the Central Billing Desk (+91-000-555-0130 Sample Demo)."
+      }
+    ]
+  }
+}

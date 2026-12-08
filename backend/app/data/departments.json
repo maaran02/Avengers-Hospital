@@ -1,0 +1,109 @@
+{
+  "sample_data_notice": "SAMPLE DATA – NOT VERIFIED REAL HOSPITAL INFORMATION. Fictional demonstration departments.",
+  "departments": [
+    {
+      "id": "cardiology",
+      "source_id": "DEPT_CARDIOLOGY",
+      "name": "Cardiology",
+      "name_ta": "இதயவியல்",
+      "floor": "2nd Floor, East Wing",
+      "floor_ta": "2-வது தளம், கிழக்குப் பிரிவு",
+      "head_doctor": "Dr. Aarav Stark",
+      "description": "Outpatient cardiac consultations, ECG, Echocardiography, lipid risk screening, and preventive heart-health guidance (administrative demonstration info).",
+      "description_ta": "இதய ஆரோக்கிய ஆலோசனைகள், இ.சி.ஜி (ECG), எக்கோ பரிசோதனை மற்றும் தடுப்பு இதயப் பராமரிப்பு சேவைகள்.",
+      "timings": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "services": ["Cardiac OPD Consultation", "12-Lead ECG", "2D Echocardiogram", "Treadmill Stress Test (TMT)", "Hypertension Follow-up"]
+    },
+    {
+      "id": "neurology",
+      "source_id": "DEPT_NEUROLOGY",
+      "name": "Neurology",
+      "name_ta": "நரம்பியல்",
+      "floor": "3rd Floor, East Wing",
+      "floor_ta": "3-வது தளம், கிழக்குப் பிரிவு",
+      "head_doctor": "Dr. Natasha Menon",
+      "description": "Outpatient neurological consultations for headache clinics, movement disorders, nerve conduction studies, and EEG scheduling.",
+      "description_ta": "தலைவலி, நரம்பு மண்டலப் பிரச்சினைகள், இ.இ.ஜி (EEG) மற்றும் நரம்பு பரிசோதனை ஆலோசனைகள்.",
+      "timings": "Mon–Sat: 9:30 AM – 4:30 PM",
+      "services": ["Neurology OPD", "Electroencephalogram (EEG)", "Nerve Conduction Study (NCS)", "Stroke Follow-up Clinic"]
+    },
+    {
+      "id": "orthopaedics",
+      "source_id": "DEPT_ORTHOPAEDICS",
+      "name": "Orthopaedics",
+      "name_ta": "எலும்பியல்",
+      "floor": "2nd Floor, West Wing",
+      "floor_ta": "2-வது தளம், மேற்குப் பிரிவு",
+      "head_doctor": "Dr. Vikram Rogers",
+      "description": "Bone, joint, sports injury, fracture follow-up, and physiotherapy coordination services.",
+      "description_ta": "எலும்பு, மூட்டு, விளையாட்டு காயங்கள் மற்றும் பிசியோதெரபி ஒருங்கிணைப்பு சேவைகள்.",
+      "timings": "Mon–Sat: 9:00 AM – 6:00 PM",
+      "services": ["Orthopaedic Consultation", "Digital X-Ray Coordination", "Plaster & Cast Clinic", "Physiotherapy Referral"]
+    },
+    {
+      "id": "general_medicine",
+      "source_id": "DEPT_GENERAL_MEDICINE",
+      "name": "General Medicine",
+      "name_ta": "பொது மருத்துவம்",
+      "floor": "1st Floor, Central Block",
+      "floor_ta": "1-வது தளம், மையப் பிரிவு",
+      "head_doctor": "Dr. Rajesh Banner",
+      "description": "Primary adult outpatient consultations, routine health checkups, chronic condition follow-ups, and specialist referrals.",
+      "description_ta": "பெரியவர்களுக்கான பொது மருத்துவ ஆலோசனை, வருடாந்திர உடல் பரிசோதனை மற்றும் நிபுணர் பரிந்துரைகள்.",
+      "timings": "Mon–Sat: 8:00 AM – 8:00 PM; Sun: 9:00 AM – 1:00 PM",
+      "services": ["General OPD", "Preventive Health Checkup", "Diabetes & Thyroid Follow-up", "Vaccination Desk"]
+    },
+    {
+      "id": "paediatrics",
+      "source_id": "DEPT_PAEDIATRICS",
+      "name": "Paediatrics",
+      "name_ta": "குழந்தைகள் நல மருத்துவம்",
+      "floor": "1st Floor, West Wing",
+      "floor_ta": "1-வது தளம், மேற்குப் பிரிவு",
+      "head_doctor": "Dr. Priya Barton",
+      "description": "Child wellness visits, growth monitoring, routine immunisation schedules, and paediatric outpatient care.",
+      "description_ta": "குழந்தைகள் நலப் பரிசோதனை, வளர்ச்சி கண்காணிப்பு மற்றும் தடுப்பூசி அட்டவணை சேவைகள்.",
+      "timings": "Mon–Sat: 8:30 AM – 6:00 PM",
+      "services": ["Paediatric OPD", "Child Immunisation Clinic", "Growth & Nutrition Review", "School Health Checkup"]
+    },
+    {
+      "id": "dermatology",
+      "source_id": "DEPT_DERMATOLOGY",
+      "name": "Dermatology",
+      "name_ta": "தோல் மருத்துவம்",
+      "floor": "3rd Floor, West Wing",
+      "floor_ta": "3-வது தளம், மேற்குப் பிரிவு",
+      "head_doctor": "Dr. Kavya Romanoff",
+      "description": "Outpatient skin, hair, nail, and allergy consultations with scheduled minor dermatology procedures.",
+      "description_ta": "தோல், முடி, நகம் மற்றும் ஒவ்வாமை தொடர்பான வெளிநோயாளி ஆலோசனைகள்.",
+      "timings": "Mon–Sat: 10:00 AM – 5:00 PM",
+      "services": ["Dermatology OPD", "Allergy Patch Testing", "Skin Biopsy Scheduling", "Paediatric Skin Care"]
+    },
+    {
+      "id": "emergency_trauma",
+      "source_id": "DEPT_EMERGENCY",
+      "name": "Emergency & Trauma",
+      "name_ta": "அவசர மற்றும் விபத்து சிகிச்சைப் பிரிவு",
+      "floor": "Ground Floor, North Gate",
+      "floor_ta": "தரைத்தளம், வடக்கு நுழைவாயில்",
+      "head_doctor": "Dr. Sanjay Odinson",
+      "description": "24/7 demonstration Emergency triage and urgent stabilization desk. In a real emergency, dial local emergency services immediately.",
+      "description_ta": "24/7 அவசர சிகிச்சைப் பிரிவு (மாதிரி தகவல்). உண்மையான அவசர நிலையில் உடனடியாக உள்ளூர் அவசர எண்ணை அழைக்கவும்.",
+      "timings": "24/7 (Every Day)",
+      "services": ["24/7 Emergency Triage", "Ambulance Receiving Bay", "Urgent Stabilization"]
+    },
+    {
+      "id": "diagnostics_radiology",
+      "source_id": "DEPT_DIAGNOSTICS",
+      "name": "Laboratory & Diagnostics",
+      "name_ta": "ஆய்வகம் மற்றும் நோயறிதல் பிரிவு",
+      "floor": "1st Floor, North Wing",
+      "floor_ta": "1-வது தளம், வடக்குப் பிரிவு",
+      "head_doctor": "Dr. Bruce Selvig",
+      "description": "Clinical pathology, blood tests, biochemistry, digital X-ray, ultrasound, CT, and MRI imaging services.",
+      "description_ta": "ரத்தப் பரிசோதனைகள், டிஜிட்டல் எக்ஸ்-ரே, அல்ட்ராசவுண்ட், சி.டி (CT) மற்றும் எம்.ஆர்.ஐ (MRI) ஸ்கேன் சேவைகள்.",
+      "timings": "Mon–Sat: 6:30 AM – 8:00 PM; Sun: 7:00 AM – 2:00 PM",
+      "services": ["Blood Sample Collection", "Digital X-Ray", "Ultrasound", "CT Scan", "MRI Scan"]
+    }
+  ]
+}

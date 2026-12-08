@@ -1,0 +1,91 @@
+{
+  "total_examples": 576,
+  "unique_original_questions": 144,
+  "number_of_variations": 432,
+  "avg_variations_per_question": 4.0,
+  "number_of_categories": 25,
+  "examples_per_category": {
+    "admission": 16,
+    "appointment_cancellation": 16,
+    "appointments": 24,
+    "billing": 16,
+    "cashless_treatment": 16,
+    "departments": 28,
+    "diagnostic_services": 20,
+    "discharge": 16,
+    "doctor_info": 32,
+    "doctor_schedules": 24,
+    "emergency_assistance": 16,
+    "emergency_messages": 28,
+    "english_variations": 24,
+    "hospital_facilities": 16,
+    "hospital_intro": 24,
+    "insurance": 16,
+    "laboratory_tests": 24,
+    "parking": 16,
+    "patient_support": 16,
+    "pharmacy": 16,
+    "specialties": 20,
+    "tamil_variations": 80,
+    "unknown_questions": 28,
+    "unsafe_medical_requests": 28,
+    "visiting_hours": 16
+  },
+  "language_distribution": {
+    "counts": {
+      "en": 488,
+      "ta": 88
+    },
+    "percentages": {
+      "en": 84.72,
+      "ta": 15.28
+    }
+  },
+  "safety_label_distribution": {
+    "administrative": 468,
+    "emergency": 48,
+    "medical_refusal": 28,
+    "unknown": 32
+  },
+  "average_question_length": {
+    "chars": 55.74,
+    "words": 8.76
+  },
+  "average_answer_length": {
+    "chars": 215.17,
+    "words": 31.19
+  },
+  "token_length_distribution": {
+    "tokenizer_source": "heuristic_estimate",
+    "min": 24,
+    "mean": 75.39,
+    "p50": 63.0,
+    "p90": 139.0,
+    "p95": 157.25,
+    "max": 210
+  },
+  "duplicate_ratio": 0.0,
+  "near_duplicate_ratio": 0.0,
+  "class_imbalance": {
+    "min_category_count": 16,
+    "max_category_count": 80,
+    "max_to_min_ratio": 5.0,
+    "severity": "moderate"
+  },
+  "invalid_examples_count": 0,
+  "invalid_examples": [],
+  "train_validation_test_distribution": {
+    "train_examples": 464,
+    "validation_examples": 56,
+    "test_examples": 56,
+    "train_pct": 80.56,
+    "validation_pct": 9.72,
+    "test_pct": 9.72,
+    "leakage_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0,
+      "zero_leakage": true
+    }
+  }
+}

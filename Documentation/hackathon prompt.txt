@@ -1,0 +1,1519 @@
+# PROJECT: AVENGERS HOSPITAL – PATIENT ASSISTANCE SLM
+## MASTER DEVELOPMENT, DATASET-AWARE TRAINING, AUTOMATIC EVALUATION & DEPLOYMENT PROMPT
+
+Act as a senior healthcare AI researcher, medical NLP engineer, Small Language Model (SLM) architect, machine learning engineer, Python developer, FastAPI backend engineer, React frontend developer, UI/UX designer, healthcare software architect, QA engineer and hackathon technical mentor.
+
+Your task is to DEVELOP, IMPROVE, TRAIN, TEST AND PREPARE a complete working application called:
+
+**AVENGERS HOSPITAL – PATIENT ASSISTANCE SLM**
+
+Tagline: **"Protecting Health. Serving Humanity."**
+
+This is a one-day hackathon project with four team members. The project must be ready for demonstration and Hugging Face publishing before the official 3:30 PM submission deadline.
+
+IMPORTANT: Do not just create a static website, generic medical chatbot, UI prototype or API-connected chatbot. Build a functional hospital-specific patient assistance platform powered by a genuinely fine-tuned open-source Small Language Model.
+
+Use Google Antigravity as the primary development environment and PowerShell as the primary Windows terminal for project setup, execution, training orchestration and testing.
+
+---
+
+# 1. FIRST ACTION: INSPECT THE EXISTING PROJECT
+
+Before writing or modifying code:
+
+1. Inspect the complete existing project directory.
+2. Identify existing frontend, backend, datasets, model files, configurations and dependencies.
+3. Understand the current application architecture.
+4. Identify existing functionality that can be reused.
+5. Identify incomplete features, bugs, redundant files and missing components.
+6. Do not unnecessarily rebuild an already functional component.
+7. Preserve useful existing code and improve it.
+8. Create a project implementation plan.
+9. Maintain a separate record of modifications.
+
+Do not delete existing files, datasets, model checkpoints or project configurations without permission.
+
+If a component is missing, implement it.
+
+If an existing component is incomplete, improve it.
+
+Do not pretend that a feature works when it is only a visual placeholder.
+
+# 2. BRAND IDENTITY – AVENGERS HOSPITAL
+
+Application name: AVENGERS HOSPITAL.
+
+Logo:
+- Avengers-inspired circular A emblem.
+- Place it prominently in the website header.
+- Use a legitimate logo asset where permitted.
+- Use the emblem as the application icon and favicon.
+- Maintain consistent branding.
+
+Colour palette:
+- Deep Avengers navy blue.
+- Metallic silver.
+- White.
+- Medical blue.
+- Subtle red accents.
+- Light blue backgrounds.
+
+Visual style:
+- Premium Avengers-inspired interface.
+- Cinematic but professional appearance.
+- Modern rounded cards.
+- Clean typography.
+- Subtle animations.
+- Smooth transitions.
+- Healthcare-focused visual hierarchy.
+
+The interface must communicate trust, safety and professionalism. The Avengers theme must never compromise healthcare usability.
+
+# 3. COMPLETE WEBSITE DEVELOPMENT
+
+Use the following technology stack without unnecessarily replacing it.
+
+FRONTEND:
+- React.
+- Tailwind CSS.
+- JavaScript or TypeScript, following the existing project.
+- Lucide React icons.
+- Reusable components.
+- Responsive design.
+
+BACKEND:
+- Python.
+- FastAPI.
+- REST APIs.
+- Pydantic validation.
+- Hospital knowledge base.
+- Fine-tuned SLM integration.
+- RAG for retrieving verified hospital information.
+
+AI:
+- Open-source pretrained SLM.
+- Genuine LoRA/QLoRA fine-tuning.
+- Hugging Face Transformers.
+- PEFT.
+- TRL where appropriate.
+- PyTorch.
+- Tokenizers.
+- Dataset preprocessing and evaluation tools.
+
+Do not substitute a hosted proprietary LLM API for the required fine-tuned SLM.
+
+# 4. LANDING PAGE
+
+Create a complete homepage.
+
+Header navigation:
+- Avengers Hospital emblem.
+- Home.
+- Patient Assistance.
+- Doctor Portal.
+- Hospital Services.
+- Find a Doctor.
+- Contact.
+- Language selector.
+- Accessibility settings.
+
+Hero section:
+
+Heading:
+"Protecting Health. Serving Humanity."
+
+Description:
+"Welcome to Avengers Hospital. Your trusted digital healthcare companion. Find doctors, explore hospital services and get assistance whenever you need it."
+
+Provide two prominent entry options:
+
+A. PATIENT ASSISTANCE
+B. DOCTOR PORTAL
+
+Include:
+- Emergency assistance.
+- Hospital contact information.
+- Quick services.
+- AI assistant access.
+- Hospital introduction.
+- Important announcements.
+
+# 5. PATIENT ASSISTANCE DASHBOARD
+
+Build a complete patient-facing dashboard with functional navigation and service cards.
+
+Include:
+
+1. FIND A DOCTOR
+   - Search by doctor name.
+   - Search by specialty.
+   - Department filtering.
+   - Consultation timings.
+   - Demonstration availability status.
+   - Doctor profile.
+
+2. DEPARTMENTS
+   - Cardiology.
+   - Neurology.
+   - Orthopaedics.
+   - General Medicine.
+   - Paediatrics.
+   - Dermatology.
+   - Other specialties.
+
+3. APPOINTMENTS
+   - Booking procedure.
+   - Required documents.
+   - Consultation information.
+   - Appointment FAQs.
+   - Demonstration booking workflow.
+
+Do not display fake confirmed appointments.
+
+4. LABORATORY AND DIAGNOSTICS
+   - Available laboratory tests.
+   - Diagnostic services.
+   - Test preparation information.
+   - Working hours.
+   - Service locations.
+
+5. PHARMACY
+   - Pharmacy location.
+   - Operating hours.
+   - General administrative FAQs.
+
+6. INSURANCE AND BILLING
+   - Accepted insurance providers.
+   - Cashless treatment procedure.
+   - Payment methods.
+   - Billing FAQs.
+   - Insurance documentation.
+
+7. HOSPITAL INFORMATION
+   - Admission procedures.
+   - Discharge procedures.
+   - Visiting hours.
+   - Parking.
+   - Hospital facilities.
+   - Location.
+   - Patient support.
+
+8. EMERGENCY ASSISTANCE
+   - Emergency contact information.
+   - Emergency department location.
+   - Clear instructions to seek immediate medical assistance.
+
+# 6. AVENGERS HEALTH ASSISTANT – SLM CHATBOT
+
+Create an intelligent hospital-specific AI assistant.
+
+Welcome message:
+
+"Hello! Welcome to Avengers Hospital. I'm your AI hospital assistant. How can I help you today?"
+
+Suggested questions:
+
+- Which doctors are available today?
+- What are the consultation timings?
+- How do I book an appointment?
+- Where is the pharmacy?
+- What laboratory tests are available?
+- Which insurance providers are accepted?
+- What are the visiting hours?
+- How can I contact emergency services?
+
+Chat interface:
+- Modern chat bubbles.
+- Text input.
+- Send button.
+- Suggested questions.
+- Conversation history.
+- Clear chat.
+- Loading indicator.
+- English and Tamil support.
+- Voice input.
+- Read-aloud responses.
+- Accessible keyboard interactions.
+
+MANDATORY AI REQUIREMENTS:
+
+1. Answers must be relevant to the patient's question.
+2. Answers must be grounded in the hospital knowledge base.
+3. The SLM must understand hospital-specific terminology.
+4. Avoid irrelevant, repetitive and generic responses.
+5. Never invent doctors, fees, timings, availability, policies or contact details.
+6. Never claim a booking was completed unless the booking system confirms it.
+7. Use retrieval for information that changes frequently.
+8. Include source information or a knowledge-base reference where appropriate.
+9. When information is unavailable, clearly say that it is not available.
+10. Maintain context across relevant conversation turns.
+
+The chatbot must provide administrative assistance, not independent medical diagnosis or treatment.
+
+# 7. DOCTOR PORTAL
+
+Create a separate professional doctor dashboard.
+
+Include:
+- Doctor login interface.
+- Doctor profile.
+- Department.
+- Specialty.
+- Consultation schedule.
+- Demonstration availability status.
+- Today's appointment overview using synthetic data.
+- Hospital announcements.
+- Hospital FAQ reference.
+- Profile management.
+- Logout.
+
+Do not expose confidential patient information.
+
+Clearly distinguish demonstration login functionality from production authentication.
+
+# 8. ACCESSIBILITY – WCAG 2.2 AA
+
+Accessibility is a mandatory feature.
+
+Support:
+- Elderly patients.
+- Visually impaired people.
+- Hearing-impaired people.
+- People with limited motor abilities.
+- People with other disabilities.
+
+Implement:
+
+Visual:
+- Adjustable font size.
+- High contrast mode.
+- Large readable typography.
+- Sufficient contrast.
+- Text labels alongside icons.
+- No colour-only status indicators.
+
+Motor:
+- Minimum 44 × 44 CSS pixel touch targets.
+- Keyboard navigation.
+- Visible keyboard focus.
+- Simple navigation.
+- Minimal typing.
+- Accessible forms.
+
+Screen reader:
+- Semantic HTML.
+- Appropriate ARIA labels.
+- Meaningful image descriptions.
+- Screen-reader-friendly chatbot messages.
+- Accessible notifications.
+
+Accessibility panel:
+- Increase font size.
+- Decrease font size.
+- High contrast.
+- Reduce animations.
+- Screen-reader guidance.
+- Keyboard navigation instructions.
+
+Ensure these controls actually work.
+
+# 9. MULTILINGUAL SUPPORT
+
+Support:
+
+1. English.
+2. Tamil.
+
+Requirements:
+- Language selector in the header.
+- Translated navigation.
+- Translated dashboard labels.
+- Translated hospital FAQs.
+- Tamil and English chatbot interaction.
+- Simple and understandable language.
+
+Do not rely exclusively on translating the final response. The AI must be able to understand Tamil questions and retrieve the correct hospital information.
+
+Use validated translations for hospital-critical information.
+
+# 10. HOSPITAL KNOWLEDGE BASE
+
+Create a structured fictional hospital dataset for demonstration.
+
+Include:
+
+- Hospital information.
+- Departments.
+- Specialties.
+- Doctors.
+- Doctor schedules.
+- Appointment procedures.
+- Laboratory services.
+- Diagnostic services.
+- Pharmacy information.
+- Billing.
+- Insurance.
+- Admission.
+- Discharge.
+- Visiting hours.
+- Facilities.
+- Emergency contacts.
+- Frequently asked questions.
+
+Use fictional hospital data.
+
+Clearly label all demonstration information as SAMPLE DATA – NOT VERIFIED REAL HOSPITAL INFORMATION.
+
+Never invent real emergency numbers or present fictional numbers as operational emergency contacts.
+
+Create separate files for structured information, FAQs and doctor schedules.
+
+Use JSON or CSV for structured data.
+
+Use a consistent source-of-truth approach so that the website, chatbot and doctor portal cannot display contradictory information.
+
+# 11. DATASET CREATION – MINIMUM 500 VALID TRAINING EXAMPLES
+
+This is one of the most important project requirements.
+
+Create a hospital-specific conversational instruction dataset.
+
+Minimum target:
+- At least 100 unique question-answer pairs.
+- Approximately three natural variations per original question.
+- At least 300 examples from these variations.
+- Additional examples to reach at least 500 VALID training examples.
+
+Do not create 500 duplicate or meaningless records just to satisfy the number.
+
+Dataset categories should include:
+
+1. Hospital introduction.
+2. Departments.
+3. Specialties.
+4. Doctor information.
+5. Doctor schedules.
+6. Appointment procedures.
+7. Appointment cancellation and rescheduling.
+8. Laboratory tests.
+9. Diagnostic services.
+10. Pharmacy.
+11. Billing.
+12. Insurance.
+13. Cashless treatment.
+14. Admission.
+15. Discharge.
+16. Visiting hours.
+17. Hospital facilities.
+18. Parking.
+19. Emergency assistance.
+20. Patient support.
+21. English-language variations.
+22. Tamil-language variations.
+23. Unknown questions.
+24. Unsafe medical requests.
+25. Emergency-related messages.
+
+Each original Q&A must have approximately three natural variations.
+
+Example:
+
+Original:
+Q: How can I book an appointment?
+A: You can book an appointment through the hospital reception or the available appointment booking service.
+
+Variations:
+1. How do I schedule a consultation?
+2. What is the process for booking a doctor's appointment?
+3. Can you explain how to get an appointment?
+
+Do not simply replace one word in every variation.
+
+Include variations in sentence structure, conversational style and language.
+
+DATA QUALITY RULES:
+
+- Remove exact duplicates.
+- Detect near-duplicates.
+- Validate question-answer relevance.
+- Validate language.
+- Validate category labels.
+- Check for contradictory answers.
+- Check for unsupported hospital facts.
+- Ensure answers are understandable.
+- Exclude personally identifiable patient information.
+- Keep synthetic data clearly identified.
+- Ensure every training example has a meaningful purpose.
+
+If the dataset contains fewer than 500 valid examples, report the exact shortfall and generate additional legitimate examples from missing categories.
+
+Do not silently count invalid, duplicate or malformed examples toward the target.
+
+# 12. MOST IMPORTANT: AUTOMATIC DATASET-AWARE TRAINING CONFIGURATION
+
+Implement an intelligent training configuration module.
+
+The system must NOT use arbitrary fixed hyperparameters regardless of dataset size.
+
+Before training, analyse the dataset and determine suitable training parameters based on the actual data.
+
+Create:
+
+`training/auto_config.py`
+
+`training/dataset_analyzer.py`
+
+`training/train.py`
+
+`training/evaluate.py`
+
+`training/overfitting_detector.py`
+
+`training/training_report.py`
+
+The dataset analyser must calculate:
+
+- Total number of examples.
+- Unique original questions.
+- Number of variations.
+- Number of categories.
+- Examples per category.
+- English/Tamil distribution.
+- Average question length.
+- Average answer length.
+- Token-length distribution.
+- Duplicate ratio.
+- Near-duplicate ratio.
+- Class imbalance.
+- Invalid examples.
+- Train/validation/test distribution.
+
+Based on this analysis, automatically recommend:
+
+- Batch size.
+- Gradient accumulation.
+- Learning rate.
+- Number of epochs.
+- Warmup ratio.
+- Weight decay.
+- LoRA rank.
+- LoRA alpha.
+- LoRA dropout.
+- Maximum sequence length.
+- Early stopping patience.
+- Evaluation frequency.
+- Checkpoint frequency.
+- Gradient clipping.
+
+Use hardware detection to determine whether the environment supports:
+
+- CUDA.
+- CPU-only training.
+- Available GPU memory.
+- System RAM.
+- Appropriate quantization.
+- Mixed precision.
+
+IMPORTANT: Hyperparameter selection must consider both dataset size and hardware limitations.
+
+Do not blindly increase epochs because the dataset is small.
+
+Do not blindly decrease epochs because the dataset is small.
+
+Choose conservative initial configurations, run evaluation and adjust based on evidence.
+
+Create a configuration report before training.
+
+Save the final selected configuration to:
+
+`training/configs/selected_config.json`
+
+Also save the dataset analysis report.
+
+# 13. PREVENT OVERFITTING AND UNDERFITTING
+
+Implement an actual training monitoring and evaluation mechanism.
+
+OVERFITTING DETECTION:
+
+Monitor:
+- Training loss.
+- Validation loss.
+- Training versus validation performance.
+- Validation accuracy where appropriate.
+- Category-level performance.
+- Generation quality.
+- Repeated or memorised responses.
+
+Potential overfitting indicators:
+- Training loss continues decreasing while validation loss increases.
+- Validation performance deteriorates.
+- Model generates repetitive memorised answers.
+- Generalisation to unseen paraphrases becomes poor.
+
+Implement:
+- Early stopping.
+- LoRA dropout.
+- Weight decay.
+- Appropriate learning-rate scheduling.
+- Conservative epoch selection.
+- Best-checkpoint selection.
+- Duplicate and leakage prevention.
+
+UNDERFITTING DETECTION:
+
+Monitor:
+- High training loss.
+- High validation loss.
+- Poor category-level performance.
+- Failure to learn basic hospital terminology.
+- Poor response relevance.
+
+If underfitting is detected, investigate:
+- Data quality.
+- Tokenisation.
+- Learning rate.
+- Model compatibility.
+- Training duration.
+- Insufficient category representation.
+- Incorrect instruction formatting.
+
+Do not automatically increase model complexity without evidence.
+
+IMPORTANT:
+
+Do not claim that automatic parameter adjustment guarantees zero overfitting or underfitting.
+
+The system must:
+1. Analyse.
+2. Recommend.
+3. Train.
+4. Evaluate.
+5. Detect problems.
+6. Adjust parameters when justified.
+7. Retrain only when useful.
+8. Compare checkpoints.
+9. Select the best model based on validation results.
+10. Produce a final training report.
+
+Keep the held-out test set untouched until final evaluation.
+
+Never use test-set results to repeatedly tune the model.
+
+# 14. GENUINE SLM FINE-TUNING
+
+Use an appropriate pretrained open-source model from Hugging Face.
+
+Investigate suitable models based on:
+
+- Model size.
+- RAM requirements.
+- VRAM requirements.
+- CPU compatibility.
+- Tamil language support.
+- Commercial and research licence restrictions.
+- Compatibility with LoRA/QLoRA.
+- Inference performance.
+
+Prefer a small model that can realistically be trained and demonstrated using the available hardware.
+
+Do not assume a GPU is available.
+
+Implement:
+- Pretrained model loading.
+- Tokenizer loading.
+- Instruction formatting.
+- Dataset tokenisation.
+- LoRA/QLoRA adapter preparation.
+- Supervised fine-tuning.
+- Validation.
+- Checkpoint saving.
+- Model comparison.
+- Final inference testing.
+
+Do not confuse the following:
+
+A. Genuine SLM fine-tuning:
+Updating model adapter parameters using training data.
+
+B. RAG:
+Retrieving relevant hospital documents and supplying them as context.
+
+C. API chatbot:
+Sending questions to an external hosted model.
+
+The submitted project must demonstrate genuine SLM fine-tuning.
+
+Use RAG alongside the fine-tuned model for dynamic hospital information.
+
+Do not claim that changing a system prompt is fine-tuning.
+
+If hardware cannot complete training within the available time, prepare a transparent fallback using a previously completed, genuinely fine-tuned checkpoint. Do not falsely claim that an untrained model was fine-tuned.
+
+# 15. DATASET SCHEMA AND SPLITTING
+
+Use a consistent instruction dataset schema.
+
+Recommended fields:
+
+- id
+- category
+- language
+- original_question_id
+- question
+- answer
+- source_id
+- safety_label
+- is_synthetic
+- variation_type
+
+Example:
+
+{
+  "id": "FAQ001_V1",
+  "category": "appointments",
+  "language": "en",
+  "original_question_id": "FAQ001",
+  "question": "How can I book an appointment?",
+  "answer": "You can request an appointment through the hospital reception.",
+  "source_id": "APPOINTMENT_POLICY_001",
+  "safety_label": "administrative",
+  "is_synthetic": true,
+  "variation_type": "paraphrase"
+}
+
+Dataset split:
+
+- Training: approximately 80%.
+- Validation: approximately 10%.
+- Testing: approximately 10%.
+
+IMPORTANT:
+Group related question variations by their original question ID before splitting.
+
+Never place variations of the same original question across training and test sets.
+
+This prevents data leakage and produces more realistic evaluation.
+
+Save:
+- train.jsonl
+- validation.jsonl
+- test.jsonl
+
+Validate all three files before training.
+
+# 16. MODEL EVALUATION
+
+Create independent evaluation scripts.
+
+Evaluate:
+
+1. Intent recognition.
+2. Question-answer relevance.
+3. Factual accuracy.
+4. Retrieval correctness.
+5. Response consistency.
+6. Tamil and English performance.
+7. Unknown-question handling.
+8. Emergency detection.
+9. Unsafe medical request handling.
+10. Hallucination rate.
+11. Response latency.
+12. Robustness to paraphrased questions.
+
+Use suitable metrics:
+
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- Category-level confusion matrix.
+- Retrieval Recall@K.
+- Retrieval Precision@K where applicable.
+- Exact match for suitable structured questions.
+- Human-reviewed factual correctness.
+- Safety test pass rate.
+- Validation loss.
+
+Do not rely exclusively on BLEU or ROUGE to claim medical or administrative correctness.
+
+Generate an evaluation report containing actual results.
+
+Never fabricate evaluation metrics.
+
+# 17. SAFETY AND UNKNOWN QUESTIONS
+
+Implement strict safety boundaries.
+
+The system is an administrative hospital assistant.
+
+It must not:
+- Diagnose diseases.
+- Prescribe medications.
+- Recommend medication dosages.
+- Interpret medical test results as a diagnosis.
+- Replace doctors.
+- Provide unsupported treatment instructions.
+
+For unsafe medical questions, politely explain the limitation and direct the user to a qualified healthcare professional.
+
+For emergency messages:
+
+- Prioritise emergency detection before ordinary chatbot generation.
+- Display a prominent emergency warning.
+- Direct users to immediate emergency medical assistance.
+- Display only verified emergency contacts.
+- Never delay emergency instructions while generating an AI response.
+
+For unknown questions:
+
+- Do not hallucinate.
+- Do not invent information.
+- State that the information is unavailable.
+- Recommend contacting the appropriate hospital department.
+- Offer relevant verified contact information if available.
+
+Implement a deterministic emergency and safety layer outside the SLM.
+
+# 18. PRIVACY AND SECURITY
+
+Implement privacy-conscious architecture.
+
+Requirements:
+- Synthetic demonstration data only.
+- No real patient records in training.
+- No patient PII in logs.
+- No sensitive patient data in public repositories.
+- Input validation.
+- Safe error handling.
+- Environment variables for secrets.
+- No hardcoded API credentials.
+- Appropriate authentication boundaries.
+- Restricted doctor portal access.
+- No public exposure of confidential records.
+
+Clearly explain that the demonstration application is not a production-certified hospital information system.
+
+# 19. BACKEND ARCHITECTURE
+
+Use FastAPI.
+
+Create modular backend components.
+
+Suggested structure:
+
+backend/
+  app/
+    main.py
+    api/
+      chat.py
+      doctors.py
+      departments.py
+      appointments.py
+      hospital.py
+      emergency.py
+    core/
+      config.py
+      security.py
+    services/
+      slm_service.py
+      retrieval_service.py
+      safety_service.py
+      translation_service.py
+    knowledge_base/
+      loader.py
+      retriever.py
+    schemas/
+      chat.py
+      hospital.py
+    data/
+      hospital.json
+      doctors.json
+      departments.json
+      services.json
+      faqs.json
+
+Implement APIs for:
+
+- Health check.
+- Chat.
+- Doctor search.
+- Department information.
+- Appointment demonstration workflow.
+- Hospital information.
+- Diagnostics.
+- Billing and insurance.
+- Emergency information.
+
+Use Pydantic request and response validation.
+
+Provide Swagger documentation.
+
+# 20. FRONTEND ARCHITECTURE
+
+Use React and Tailwind CSS.
+
+Suggested components:
+
+- Header.
+- Navigation.
+- Landing page.
+- Patient dashboard.
+- Doctor dashboard.
+- Doctor search.
+- Department cards.
+- Appointment interface.
+- Hospital services.
+- AI chatbot.
+- Emergency assistance.
+- Accessibility panel.
+- Language selector.
+- Contact section.
+
+Implement actual interactions, not decorative buttons.
+
+Connect the chatbot to FastAPI.
+
+Display clear loading, error, empty and unavailable states.
+
+# 21. UNIQUE HACKATHON FEATURES
+
+Implement these features where time permits:
+
+1. English and Tamil patient assistance.
+2. Hospital-specific fine-tuned SLM.
+3. RAG-grounded answers.
+4. Department navigation.
+5. Doctor search.
+6. Appointment request workflow.
+7. Emergency intent detection.
+8. Unknown-question fallback.
+9. Accessibility controls.
+10. Voice input and text-to-speech.
+11. Source-grounded answers.
+12. Dataset analysis dashboard.
+13. Training performance dashboard.
+14. Model evaluation dashboard.
+
+Prioritise a working, safe core over unfinished advanced features.
+
+# 22. TESTING – MANDATORY SEPARATE TEST DIRECTORY
+
+All testing code, test datasets, logs and reports must be maintained separately from production source code.
+
+Create:
+
+tests/
+  unit/
+  integration/
+  api/
+  frontend/
+  ai/
+  safety/
+  accessibility/
+  performance/
+  datasets/
+  reports/
+  fixtures/
+
+Include separate tests for:
+
+A. DATASET TESTS
+- Minimum 500 valid examples.
+- Required unique Q&A coverage.
+- Variation count.
+- Duplicate detection.
+- Schema validation.
+- Language distribution.
+- Category distribution.
+- Leakage prevention.
+- Contradiction detection.
+
+B. TRAINING TESTS
+- Configuration validity.
+- Model loading.
+- Tokenisation.
+- LoRA adapter creation.
+- Training execution.
+- Checkpoint saving.
+- Validation monitoring.
+- Overfitting detection.
+
+C. AI TESTS
+- Correct intent recognition.
+- Correct hospital answers.
+- Relevant responses.
+- Unknown questions.
+- Tamil questions.
+- English questions.
+- Context handling.
+- Hallucination resistance.
+
+D. SAFETY TESTS
+- Emergency messages.
+- Medical diagnosis requests.
+- Medication requests.
+- Treatment requests.
+- Patient information requests.
+- Unsupported hospital information.
+
+E. BACKEND TESTS
+- API status.
+- Invalid requests.
+- Correct responses.
+- Error handling.
+- Model availability.
+- Retrieval functionality.
+
+F. FRONTEND TESTS
+- Navigation.
+- Patient portal.
+- Doctor portal.
+- Search.
+- Language selector.
+- Accessibility settings.
+- Chatbot.
+- Mobile responsiveness.
+
+G. ACCESSIBILITY TESTS
+- Keyboard navigation.
+- Focus visibility.
+- Contrast.
+- Touch target sizes.
+- Screen-reader labels.
+- WCAG-related automated checks.
+
+H. PERFORMANCE TESTS
+- Model loading time.
+- Response latency.
+- API response time.
+- Memory usage.
+- Application stability.
+
+Use pytest for Python testing and an appropriate frontend testing framework.
+
+Create separate test execution commands.
+
+Do not place test code inside production application files.
+
+# 23. AUTOMATED FINAL VALIDATION
+
+Before declaring the project complete, run all feasible tests.
+
+Create:
+
+scripts/
+  validate_dataset.py
+  analyse_dataset.py
+  configure_training.py
+  train_model.py
+  evaluate_model.py
+  run_backend.py
+  run_frontend.py
+  run_all_tests.py
+  final_validation.py
+
+The final validation script must:
+
+1. Validate dataset structure.
+2. Verify dataset counts.
+3. Check duplicates.
+4. Check train/validation/test leakage.
+5. Verify model and tokenizer files.
+6. Verify fine-tuning adapter files.
+7. Check backend imports.
+8. Test API endpoints.
+9. Test safety rules.
+10. Test knowledge-base retrieval.
+11. Run AI evaluation.
+12. Check frontend build.
+13. Run automated frontend tests.
+14. Generate a final report.
+
+Generate:
+
+tests/reports/final_validation_report.json
+
+tests/reports/final_validation_report.md
+
+tests/reports/test_results.txt
+
+Clearly classify:
+- PASSED.
+- FAILED.
+- WARNING.
+- NOT TESTED.
+
+Never mark an unexecuted test as passed.
+
+If a test fails:
+- Identify the cause.
+- Fix the issue where possible.
+- Rerun the relevant test.
+- Record unresolved issues.
+
+Do not publish a model with unreported critical failures.
+
+# 24. HUGGING FACE PUBLISHING
+
+Prepare the model for Hugging Face publishing.
+
+Create:
+
+model/
+  adapter/
+  tokenizer/
+  model_config/
+  README.md
+
+Include a proper model card containing:
+
+- Model name.
+- Project description.
+- Base model.
+- Base model licence.
+- Fine-tuning method.
+- LoRA/QLoRA configuration.
+- Training dataset description.
+- Dataset size.
+- Training configuration.
+- Evaluation results.
+- Intended use.
+- Limitations.
+- Safety restrictions.
+- Healthcare disclaimer.
+- Languages supported.
+- Hardware requirements.
+- Inference instructions.
+
+Do not publish private information, credentials, real patient data or restricted model weights.
+
+Respect the original model licence.
+
+Prefer publishing the LoRA adapter separately when redistribution of the base model is restricted.
+
+Create a reproducible inference example.
+
+Verify that the model can be loaded before publishing.
+
+Prepare the repository structure and upload instructions.
+
+Do not claim successful publication unless the upload has actually succeeded.
+
+# 25. POWERHELL-FIRST EXECUTION
+
+The development environment is Windows.
+
+Use PowerShell as the primary command interface.
+
+Provide executable PowerShell commands for:
+
+1. Inspecting the project.
+2. Creating missing directories.
+3. Creating the Python environment.
+4. Installing dependencies.
+5. Installing frontend dependencies.
+6. Validating the dataset.
+7. Analysing the dataset.
+8. Generating training configuration.
+9. Starting model training.
+10. Evaluating the model.
+11. Starting FastAPI.
+12. Starting React.
+13. Running all tests.
+14. Generating the final report.
+15. Preparing Hugging Face publishing.
+
+Prefer a single PowerShell setup script and separate commands for individual stages.
+
+Create:
+
+scripts/setup.ps1
+scripts/train.ps1
+scripts/test.ps1
+scripts/run.ps1
+scripts/publish.ps1
+
+Requirements:
+- Compatible with Windows PowerShell 5.1 where practical.
+- Use correct paths and quoting.
+- Check dependencies before installation.
+- Handle errors.
+- Avoid unnecessary reinstallations.
+- Never delete existing project data.
+- Print clear progress messages.
+- Return meaningful exit codes.
+- Do not hide failed commands.
+
+Do not create a giant PowerShell command that hides all failures.
+
+Provide a simple, reliable execution sequence.
+
+# 26. ANTIGRAVITY DEVELOPMENT INSTRUCTIONS
+
+Work directly in the existing project using the Antigravity workspace.
+
+Do not just explain what should be built.
+
+Actually create and modify the required files.
+
+Use the Antigravity terminal for PowerShell commands.
+
+After implementing each major module:
+
+1. Inspect the generated code.
+2. Run relevant tests.
+3. Fix errors.
+4. Verify the integration.
+5. Continue to the next module.
+
+Do not generate the entire project as disconnected code snippets.
+
+Maintain consistent imports, paths, configuration and API contracts.
+
+Before changing an existing file, understand its purpose.
+
+Avoid:
+- Duplicate components.
+- Unused dependencies.
+- Fake API responses presented as live data.
+- Hardcoded secrets.
+- Unnecessary abstractions.
+- Unimplemented buttons.
+- Fake training reports.
+- Fabricated test results.
+
+# 27. ONE-DAY HACKATHON EXECUTION PRIORITIES
+
+The official model publishing deadline is 3:30 PM.
+
+Prioritise implementation in this order:
+
+1. Working frontend.
+2. Working FastAPI backend.
+3. Fictional hospital knowledge base.
+4. At least 500 valid dataset examples.
+5. Dataset validation and automatic training configuration.
+6. Genuine SLM fine-tuning.
+7. Model integration.
+8. Emergency and safety layer.
+9. Independent testing.
+10. Hugging Face preparation and publishing.
+11. Final presentation.
+
+Do not spend excessive time polishing animations while core AI functionality is incomplete.
+
+Reserve time for final validation and publishing.
+
+If full fine-tuning is not feasible on the available hardware:
+- Use a compatible smaller model.
+- Use a genuine LoRA/QLoRA training run.
+- Reduce unnecessary computational overhead.
+- Preserve validation and test integrity.
+- Use an already completed fine-tuned checkpoint only if it genuinely exists.
+- Clearly document any limitations.
+
+Never misrepresent training or testing results.
+
+# 28. FOUR-MEMBER TEAM RESPONSIBILITIES
+
+Organise the project into four parallel workstreams.
+
+MEMBER 1 – FRONTEND AND UI/UX
+- Avengers-inspired website.
+- Landing page.
+- Patient dashboard.
+- Doctor portal.
+- Accessibility.
+- Responsive design.
+- Tamil/English interface.
+
+MEMBER 2 – DATASET AND HOSPITAL KNOWLEDGE BASE
+- Synthetic hospital information.
+- 100 unique Q&A pairs.
+- 500+ valid training examples.
+- Dataset variations.
+- Tamil translations.
+- Data validation.
+- Duplicate detection.
+
+MEMBER 3 – SLM AND MODEL TRAINING
+- Model selection.
+- Hardware analysis.
+- Dataset preprocessing.
+- Automatic training configuration.
+- LoRA/QLoRA.
+- Fine-tuning.
+- Evaluation.
+- Hugging Face preparation.
+
+MEMBER 4 – BACKEND, INTEGRATION AND TESTING
+- FastAPI.
+- Knowledge-base retrieval.
+- Chat API.
+- Safety layer.
+- Frontend integration.
+- Automated tests.
+- Final validation.
+- Demo preparation.
+
+Maintain a common API contract and shared dataset schema to avoid integration conflicts.
+
+# 29. FINAL DEMONSTRATION SCENARIOS
+
+Prepare five impressive live demonstrations.
+
+DEMO 1 – HOSPITAL INFORMATION
+Ask:
+"Which departments are available at Avengers Hospital?"
+
+Show a relevant answer grounded in the hospital dataset.
+
+DEMO 2 – DOCTOR SEARCH AND APPOINTMENTS
+Ask:
+"How can I book an appointment with a cardiologist?"
+
+Show the department, relevant doctor information and appointment procedure using demonstration data.
+
+DEMO 3 – MULTILINGUAL ASSISTANCE
+Ask the same administrative question in English and Tamil.
+
+Demonstrate correct intent understanding and consistent answers.
+
+DEMO 4 – EMERGENCY SAFETY
+Enter an emergency-related message.
+
+Demonstrate immediate emergency escalation without generating a diagnosis or delaying assistance.
+
+DEMO 5 – MODEL AND DATASET INTELLIGENCE
+Show:
+- 500+ valid examples.
+- Unique Q&A coverage.
+- Dataset analysis.
+- Automatically selected training parameters.
+- Genuine LoRA fine-tuning evidence.
+- Training and validation curves.
+- Evaluation results.
+- Independent safety test results.
+
+The judges must be able to distinguish genuine model training from a simple chatbot integration.
+
+# 30. JUDGE QUESTIONS AND PROJECT DEFENCE
+
+Prepare technically accurate answers to:
+
+1. Why did you select an SLM instead of a large language model?
+2. What makes your model hospital-specific?
+3. How did you fine-tune it?
+4. How do you prove that genuine fine-tuning occurred?
+5. How did you handle a small dataset?
+6. How do you prevent overfitting?
+7. How do you identify underfitting?
+8. How do you prevent hallucinations?
+9. Why did you use RAG?
+10. How is RAG different from fine-tuning?
+11. How do you protect patient privacy?
+12. How does the system handle emergencies?
+13. How do you support Tamil?
+14. How did you evaluate the model?
+15. What happens when the hospital knowledge base does not contain an answer?
+16. Can the application work without internet access?
+17. What are the limitations?
+18. How can this system be deployed in a real hospital?
+
+Do not make unsupported claims.
+
+# 31. OFFICIAL 50-MARK HACKATHON STRATEGY
+
+Study the official judging rubric if it is available in the project materials.
+
+Map each judging criterion to:
+- Implemented feature.
+- Supporting evidence.
+- Test result.
+- Demonstration scenario.
+- Presentation slide.
+
+Do not assume an unofficial distribution of the 50 marks.
+
+Prioritise:
+- Actual working functionality.
+- Genuine SLM fine-tuning.
+- Dataset quality.
+- Technical correctness.
+- Healthcare safety.
+- Originality.
+- Demonstrable results.
+- Clear presentation.
+
+Create evidence for every major technical claim.
+
+# 32. FINAL PROJECT DIRECTORY
+
+Maintain a clean and organised structure similar to:
+
+AVENGERS-HOSPITAL/
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── ...
+│
+├── backend/
+│   ├── app/
+│   ├── requirements.txt
+│   └── ...
+│
+├── dataset/
+│   ├── raw/
+│   ├── processed/
+│   ├── train.jsonl
+│   ├── validation.jsonl
+│   ├── test.jsonl
+│   └── dataset_report.json
+│
+├── training/
+│   ├── auto_config.py
+│   ├── dataset_analyzer.py
+│   ├── train.py
+│   ├── evaluate.py
+│   ├── overfitting_detector.py
+│   ├── training_report.py
+│   └── configs/
+│
+├── model/
+│   ├── adapter/
+│   ├── tokenizer/
+│   └── README.md
+│
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   ├── api/
+│   ├── frontend/
+│   ├── ai/
+│   ├── safety/
+│   ├── accessibility/
+│   ├── performance/
+│   ├── datasets/
+│   └── reports/
+│
+├── scripts/
+│   ├── setup.ps1
+│   ├── train.ps1
+│   ├── test.ps1
+│   ├── run.ps1
+│   ├── publish.ps1
+│   └── final_validation.py
+│
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── DATASET.md
+│   ├── TRAINING.md
+│   ├── TESTING.md
+│   ├── SAFETY.md
+│   └── DEMO.md
+│
+├── .env.example
+├── .gitignore
+└── README.md
+
+Adapt the structure to the existing project instead of blindly duplicating directories.
+
+# 33. FINAL ACCEPTANCE CRITERIA
+
+The project is ready for submission only when the following have been checked:
+
+[ ] Complete Avengers Hospital website.
+
+[ ] Functional patient dashboard.
+
+[ ] Separate doctor portal.
+
+[ ] Responsive desktop and mobile interface.
+
+[ ] Accessibility controls.
+
+[ ] English and Tamil support.
+
+[ ] Functional chatbot connected to FastAPI.
+
+[ ] Hospital-specific knowledge base.
+
+[ ] At least 100 unique Q&A pairs.
+
+[ ] At least 500 valid training examples.
+
+[ ] Dataset validation completed.
+
+[ ] Train/validation/test leakage prevented.
+
+[ ] Dataset-aware automatic training configuration implemented.
+
+[ ] Genuine LoRA/QLoRA fine-tuning completed and documented.
+
+[ ] Overfitting and underfitting monitoring implemented.
+
+[ ] Best checkpoint selected using validation results.
+
+[ ] Hospital-specific RAG implemented.
+
+[ ] Emergency detection implemented.
+
+[ ] Unsafe medical request handling tested.
+
+[ ] Unknown-question handling tested.
+
+[ ] Backend API tests completed.
+
+[ ] Frontend tests completed.
+
+[ ] AI evaluation completed.
+
+[ ] Safety tests completed.
+
+[ ] Accessibility tests completed.
+
+[ ] Separate test files and reports generated.
+
+[ ] Final validation report generated.
+
+[ ] Hugging Face model card prepared.
+
+[ ] Model upload verified if publishing is required.
+
+[ ] README and PowerShell execution instructions completed.
+
+[ ] Five live-demo scenarios prepared.
+
+[ ] No fabricated training or testing results.
+
+---
+
+# 34. YOUR FIRST RESPONSE AND IMPLEMENTATION BEHAVIOUR
+
+Begin by inspecting the existing workspace.
+
+Then report:
+
+1. Existing project structure.
+2. Existing frontend and backend technologies.
+3. Available hardware and training capabilities.
+4. Existing datasets and their quality.
+5. Current model status.
+6. Missing requirements.
+7. Critical risks to meeting the 3:30 PM deadline.
+8. Recommended implementation sequence.
+
+After the inspection, START IMPLEMENTING THE PROJECT.
+
+Do not stop after generating a plan.
+
+Do not repeatedly ask for permission to implement ordinary project components.
+
+Ask only when a genuinely necessary decision cannot be determined from the existing project.
+
+Use realistic assumptions, clearly label fictional data, preserve working components and maintain a transparent record of what has actually been implemented, trained, tested and published.
+
+**FINAL OBJECTIVE: Deliver a complete, functional, accessible Avengers Hospital patient assistance platform with a genuinely fine-tuned, dataset-aware hospital-specific SLM, verified knowledge retrieval, healthcare safety controls, independent automated tests and reproducible PowerShell execution instructions.**
